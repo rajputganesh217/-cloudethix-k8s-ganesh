@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: master_nginx
+  labels:
+    app: master_nginx
+spec:
+  containers:
+  - name: master-nginx
+    image: cloudethix_master_nginx_yourname:latest

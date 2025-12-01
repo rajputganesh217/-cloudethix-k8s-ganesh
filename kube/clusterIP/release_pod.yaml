@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: release_nginx
+  labels:
+    app: release_nginx
+spec:
+  containers:
+  - name: release-nginx
+    image: cloudethix_release_nginx_yourname:latest
